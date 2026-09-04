@@ -1,4 +1,6 @@
 * {
+  margin: 0;
+  padding: 0;
   box-sizing: border-box; /* uitleg over wat dit is */
 }
 
@@ -15,6 +17,8 @@ html {
 /* In de <body> wordt de inhoud met "display: flex" in het midden geplaats. */
 /* En krijgt de <body> en alle inhoud een font en kleur. */
 body {
+  background-image: url(../assets/background.jpg);
+  background-size: cover;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -39,9 +43,8 @@ article {
   min-width: 20em;
   border-radius: 1rem;
   background: rgb(0 239 255);
-  background: linear-gradient(0deg, rgb(0 239 255) 40%, #4e54c8 100%);
+  background: linear-gradient(0deg, rgb(66 133 255) 40%, #4285ff 100%);
   box-shadow: 0 0 20px 20px rgb(0 0 0 / .1);
-  
   transition: .25s;
 }
 
