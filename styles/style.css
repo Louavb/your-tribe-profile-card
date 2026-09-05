@@ -4,14 +4,6 @@
   box-sizing: border-box; /* uitleg over wat dit is */
 }
 
-/* HTML */
-/* Hier wordt met een 'type selector' een element in de html geselecteerd. */
-/* Dit verwijst naar het <html> element. De <html> krijgt een lichtgele achtergrond. */
-
-html {
-  background:lightyellow;
-}
-
 /* BODY */
 /* Hier wordt met een 'type selector' het <body> element geselecteerd. */
 /* In de <body> wordt de inhoud met "display: flex" in het midden geplaats. */
